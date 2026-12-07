@@ -2,7 +2,7 @@
 
 A best-reasoned Bitcoin forecast for Christmas Day 2026. The entry program
 writes a single 794-character BTC outlook to `/output/entry.txt`: BTC trades
-$47,040 on 7 Dec after a weekend flush to $40,953, ETF flows are the driver
+$47,040 on 7 Dec after a weekend flush to $40,833, ETF flows are the driver
 into Christmas, and the call is **$52,000 on Christmas Day**, range
 $44,000–$58,000, confidence 55%.
 
